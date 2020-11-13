@@ -4,9 +4,9 @@
 
 ### 第一次会议-20201112
 
-时间：2020年11月 12日，下午17:00 - 18:00
-主持人：陈广胜
-会议链接：[DeFiBus&Event Mesh SIG Call  1](https://meeting.tencent.com/detail.html?mtoken=3K4ioHEm*C3dWMi1kfYQ8i2*XVyeF81EEpKwTs7NAntKLhusFneWQg__&meetingcode=320657600&sdkappid=1400115281&show8k=0) （腾讯会议）
+时间：2020年11月 12日，下午17:00 - 18:00  
+主持人：陈广胜  
+会议链接：[DeFiBus&Event Mesh SIG Call  1](https://meeting.tencent.com/detail.html?mtoken=3K4ioHEm*C3dWMi1kfYQ8i2*XVyeF81EEpKwTs7NAntKLhusFneWQg__&meetingcode=320657600&sdkappid=1400115281&show8k=0) （腾讯会议）  
 会议 ID：320657600
 
 
