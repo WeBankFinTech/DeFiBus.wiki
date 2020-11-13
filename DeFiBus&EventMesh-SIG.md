@@ -1,4 +1,4 @@
-Welcome to the DeFiBus wiki!
+
 
 ## DeFiBus&EventMesh SIG 
 
@@ -61,11 +61,11 @@ Welcome to the DeFiBus wiki!
 
    
 
-   **需求：**
+   **需求：**  
    ● 基于EDA来做服务编排，事件协调
    ● 基于EDA来做分布式事务
            
-   **提问：**
+   **提问：**  
    ● 同步调用实现方式？
    defibus同步/异步底层都是通过MQ来实现的
 
@@ -77,7 +77,7 @@ Welcome to the DeFiBus wiki!
 
    
 
-   **关于平安目前微服务使用现状**
+   **关于平安目前微服务使用现状**  
    ● servicemesh 落地情况（暂未落地）
    ● 分布式运行时，也在调研dapr
    ● 有事件治理方面诉求
@@ -90,12 +90,12 @@ Welcome to the DeFiBus wiki!
 
    
 
-   **需求：**
+   **需求：**  
    ● 关注服务编排，限流熔断，监控告警
 
    
 
-   **提问：**
+   **提问：**  
    ● 关于defibus&eventmesh的开源代码使用问题
            demo跑不起来，代码缺少注释
            架构有点模糊
@@ -105,7 +105,7 @@ Welcome to the DeFiBus wiki!
 
    
 
-   **建议：**
+   **建议：** 
 
    找几个项目亮点或者特性，重点投入，吸引更多的开发者参与进来。
 
@@ -113,6 +113,6 @@ Welcome to the DeFiBus wiki!
 
 3. 沙加
 
-   **建议：**
+   **建议：**  
 
    事件接入可以先用cloudevents，事件处理参考下azure的eventgrid，事件需要有个schema registry，用来解偶为事件处理做准备。基于rmq的事务支持本地和分布式两种事务模型。最后，也是最主要的是控制面需要抽象下，类似istio
